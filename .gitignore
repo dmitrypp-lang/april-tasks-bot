@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+april_tasks_data.json
+.env
